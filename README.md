@@ -1,25 +1,31 @@
-# README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+# 勤怠管理くん（仮）
 
-Things you may want to cover:
+## 📌 概要
+1日の中で複数回勤務がある職種に特化した、シンプルな勤怠管理アプリです。
+打刻ベースでの実働時間を自動で集計し、Excelよりも簡単・正確に時間を記録できます。
 
-* Ruby version
+---
 
-* System dependencies
+## 🧠 開発の背景
 
-* Configuration
+住み込みのリゾートバイト時に1日に複数のシフトがあり、開始・終了時間が毎回違っていたため手書きやExcelで管理するのに苦労しました。間違いやすく、休憩時間や実働時間の計算に時間がかかっていました。
+そこで「ボタンを押すだけで打刻できる」「実働時間が自動で集計される」ようなシンプルな勤怠管理ツールがあれば、と思ったのが開発のきっかけです。
 
-* Database creation
+---
 
-* Database initialization
+## 🎯 ターゲットユーザー
+- 勤怠管理を手作業で行っている小規模事業者
+- 勤務時間が日によって不規則な業種
+- ハイシーズンのみスタッフが増える業種（民宿、飲食、観光など）
+- 無料で簡単に使える勤怠アプリを探している方
 
-* How to run the test suite
+---
 
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
-# kintai
+## 💡 主な利用シーン
+- 民宿・ペンション
+- 飲食店
+- 清掃スタッフ
+- シーズンワーク（海の家、スキー場）
+- 訪問介護や送迎スタッフ
+- 展示会やイベント設営スタッフ
